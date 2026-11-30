@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lumav — lecteur multimédia local</title>
+    <meta
+      name="description"
+      content="Lumav est un hub multimédia sérieux pour Windows : bibliothèque, lecture vidéo/audio, sous-titres et traduction locale."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Lumav">Lumav</a>
+        <span class="product">Dev Studio</span>
+      </header>
+
+      <main class="hero">
+        <section class="intro" aria-labelledby="title">
+          <p class="eyebrow">Logiciel desktop Windows</p>
+          <h1 id="title">Un lecteur multimédia, sérieux et sans fioriture.</h1>
+          <p class="lead">
+            Bibliothèque locale, lecture vidéo et audio, sous-titres, traduction et espace privé.
+            Lumav reste sobre, sombre et lisible, comme l'application.
+          </p>
+
+          <div class="actions">
+            <button id="download" class="download" type="button" disabled>Télécharger</button>
+            <span id="version" class="meta">Windows</span>
+          </div>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+          <section id="notes-box" class="notes" aria-labelledby="notes-title" hidden>
+            <h2 id="notes-title">Dernière mise à jour</h2>
+            <p id="notes"></p>
+          </section>
+          <noscript>JavaScript est nécessaire pour récupérer la version et le lien de téléchargement.</noscript>
+        </section>
+
+        <section class="preview" aria-label="Aperçu de l'interface">
+          <div class="window">
+            <div class="window-bar">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="window-title">Lumav</span>
+            </div>
+            <div class="window-body">
+              <aside class="nav">
+                <span>Accueil</span>
+                <span>Bibliothèque</span>
+                <span>Favoris</span>
+                <span>Planning</span>
+                <span>Paramètres</span>
+              </aside>
+              <div class="content">
+                <p class="content-title">Bibliothèque</p>
+                <div class="grid">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Lumav</span>
+        <span>Monsieur Dev · Dev Studio</span>
+      </footer>
+    </div>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
