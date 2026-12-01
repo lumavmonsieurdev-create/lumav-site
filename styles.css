@@ -263,3 +263,42 @@ noscript {
     padding-bottom: 48px;
   }
 }
+
+#notes {
+  line-height: 1.65;
+  font-size: 0.95rem;
+}
+
+.notes-title {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.notes-subtitle {
+  margin: 1.5rem 0 0.5rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.notes-paragraph {
+  margin: 0 0 0.85rem 0;
+  opacity: 0.9;
+}
+
+.notes-list {
+  margin: 0.25rem 0 1rem 0;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.notes-list li {
+  opacity: 0.9;
+}
+
+.notes-list strong {
+  font-weight: 600;
+  opacity: 1;
+}
