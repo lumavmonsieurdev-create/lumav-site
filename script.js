@@ -74,7 +74,7 @@ function renderFormattedNotes(container, rawText) {
 }
 
 async function loadRelease() {
-  const response = await fetch(`${MANIFEST_URL}?t=${Date.now()}`, {
+  const response = await fetch(MANIFEST_URL, {
     cache: 'no-store',
     headers: { accept: 'application/json' }
   })
